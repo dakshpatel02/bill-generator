@@ -14,8 +14,6 @@ body{background:#f0f6ff;color:#1a2a4a;font-family:'Poppins','Segoe UI',sans-seri
   --danger:#ef4444;--success:#10b981;--wa:#25d366;--pdf:#e8472a;--xl:#1d6f42;
   --shadow:0 2px 12px rgba(59,130,246,0.10);
 }
-
-/* HEADER */
 .hdr{
   background:#fff;border-bottom:2px solid var(--border);
   padding:18px 36px;display:flex;align-items:center;justify-content:space-between;
@@ -39,18 +37,12 @@ body{background:#f0f6ff;color:#1a2a4a;font-family:'Poppins','Segoe UI',sans-seri
 }
 .tab.active{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
 .tab:hover:not(.active){background:var(--blue-l);border-color:var(--blue)}
-
-/* LAYOUT */
 .main{max-width:1100px;margin:0 auto;padding:30px 20px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
-
-/* CARDS */
 .card{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:26px;box-shadow:var(--shadow)}
 .sec{
   font-size:11px;letter-spacing:2px;color:var(--blue);text-transform:uppercase;
   margin-bottom:18px;border-bottom:2px solid var(--blue-l);padding-bottom:10px;font-weight:600
 }
-
-/* FORMS */
 label{display:block;font-size:11px;letter-spacing:1px;color:var(--muted);text-transform:uppercase;margin-bottom:5px;font-weight:500}
 input,textarea,select{
   width:100%;background:#f8fbff;border:1.5px solid var(--border);border-radius:8px;
@@ -60,8 +52,6 @@ input,textarea,select{
 input:focus,textarea:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(59,130,246,.12);background:#fff}
 .row{margin-bottom:15px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:15px}
-
-/* ITEMS */
 .item-hdr{display:grid;grid-template-columns:2fr 1fr 1fr 32px;gap:8px;margin-bottom:6px}
 .item-row{display:grid;grid-template-columns:2fr 1fr 1fr 32px;gap:8px;align-items:end;margin-bottom:8px}
 .rm{
@@ -77,17 +67,12 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);box-shadow:0 0 
   transition:all .2s;border-radius:7px;font-weight:600
 }
 .add-btn:hover{background:var(--blue);color:#fff}
-
-/* SUMMARY */
 .summary{background:#f0f6ff;border:1.5px solid var(--blue-m);padding:16px;margin-top:16px;border-radius:10px}
 .s-row{display:flex;justify-content:space-between;padding:7px 0;font-size:13px;border-bottom:1px solid var(--border);color:var(--navy)}
-.s-row:last-of-type{border-bottom:none}
 .t-row{
   display:flex;justify-content:space-between;padding:12px 0 4px;
   font-size:17px;font-weight:700;color:var(--blue);border-top:2px solid var(--blue-m);margin-top:4px
 }
-
-/* BUTTONS */
 .btn{
   width:100%;border:none;padding:13px;font-size:12px;letter-spacing:1.5px;
   text-transform:uppercase;cursor:pointer;font-family:'Poppins',sans-serif;
@@ -102,8 +87,6 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);box-shadow:0 0 
 .btn-pdf:hover{background:#c73a20}
 .btn-xl{background:var(--xl);color:#fff}
 .btn-xl:hover{background:#155233}
-
-/* ACTION BAR */
 .action-bar{display:none;margin-top:16px;border:1.5px solid var(--blue-m);padding:18px;background:var(--blue-l);border-radius:12px}
 .action-title{font-size:11px;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase;margin-bottom:14px;font-weight:600}
 .action-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -112,8 +95,6 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);box-shadow:0 0 
   margin-top:12px;font-size:11px;line-height:1.8;color:#374151;
   white-space:pre-wrap;max-height:180px;overflow-y:auto;display:none
 }
-
-/* HISTORY */
 .sm-btn{
   background:#fff;border:1.5px solid var(--border);color:var(--muted);
   padding:6px 12px;font-size:10px;letter-spacing:1px;text-transform:uppercase;
@@ -140,8 +121,6 @@ tr:hover td{background:#f8fbff}
   border-radius:6px;font-weight:500
 }
 .del-btn:hover{background:#fee2e2}
-
-/* TOAST */
 .toast{
   position:fixed;bottom:24px;right:24px;padding:12px 22px;font-size:12px;
   letter-spacing:1px;font-weight:600;border-radius:9px;z-index:9999;
@@ -149,9 +128,23 @@ tr:hover td{background:#f8fbff}
   box-shadow:0 4px 20px rgba(0,0,0,.15)
 }
 .toast.show{opacity:1}
-
-/* HINT TEXT */
 .hint{font-size:10px;color:var(--muted);margin-top:4px;letter-spacing:.5px}
+
+/* Business dropdown styling */
+.biz-select-wrap{
+  background:var(--blue-l);border:1.5px solid var(--blue-m);border-radius:10px;
+  padding:14px 16px;margin-bottom:18px;
+}
+.biz-select-wrap label{color:var(--blue);font-size:11px;letter-spacing:1.5px;margin-bottom:8px}
+.biz-select-wrap select{
+  background:#fff;border:1.5px solid var(--blue-m);font-size:13px;
+  font-weight:500;color:var(--navy);border-radius:8px;
+}
+.autofill-badge{
+  display:inline-flex;align-items:center;gap:5px;background:#dcfce7;
+  border:1px solid #6ee7b7;color:#15803d;font-size:10px;font-weight:600;
+  padding:3px 10px;border-radius:20px;margin-top:8px;letter-spacing:.5px
+}
 
 @media(max-width:700px){
   .main{grid-template-columns:1fr}
@@ -168,7 +161,7 @@ tr:hover td{background:#f8fbff}
   <div class="brand">
     <div class="brand-icon">S</div>
     <div>
-      <div class="logo"><span class="sankalp">sankalp</span><span class="ei">ei</span></div>
+      <div class="logo"><span class="sankalp">Sankalp</span><span class="ei">ei</span></div>
       <div class="sub">Personal Bill Generator</div>
     </div>
   </div>
@@ -193,13 +186,30 @@ tr:hover td{background:#f8fbff}
       <div class="row"><label>Due Date</label><input type="date" id="dueDate"></div>
     </div>
 
+    <!-- FROM CARD with Business Dropdown -->
     <div class="card" style="margin-top:18px">
       <div class="sec">From (You)</div>
+
+      <!-- Business Quick-Select -->
+      <div class="biz-select-wrap">
+        <label>Select Your Business</label>
+        <select id="bizSelect" onchange="fillBusiness()">
+          <option value="">— Choose a business —</option>
+          <option value="sei">Sankalp Electronics &amp; Infosys</option>
+          <option value="ci">Chopra Infosys</option>
+          <option value="dt">Dax Technologies</option>
+        </select>
+        <div id="autofill-badge" style="display:none" class="autofill-badge">
+          ✓ Your details auto-filled
+        </div>
+      </div>
+
       <div class="row"><label>Your Name *</label><input id="fromName" placeholder="Your name / business"></div>
       <div class="row"><label>Your Email</label><input id="fromEmail" placeholder="you@email.com"></div>
       <div class="row"><label>Your Address</label><input id="fromAddress" placeholder="Your address"></div>
     </div>
 
+    <!-- CLIENT CARD (manual) -->
     <div class="card" style="margin-top:18px">
       <div class="sec">Client Details</div>
       <div class="row"><label>Client Name *</label><input id="clientName" placeholder="Client name"></div>
@@ -256,7 +266,6 @@ tr:hover td{background:#f8fbff}
       </div>
       <div class="row"><label>Notes / Terms</label><textarea id="notes" style="min-height:65px;resize:vertical" placeholder="Payment terms, bank details, thank you..."></textarea></div>
 
-      <!-- SUMMARY -->
       <div class="summary">
         <div class="s-row"><span style="color:var(--muted);font-size:12px">Subtotal</span><span id="s-sub" style="font-weight:500">Rs.0.00</span></div>
         <div class="s-row" id="dis-row" style="display:none"><span style="color:var(--muted);font-size:12px" id="dis-lbl">Discount</span><span style="color:var(--danger);font-weight:500" id="s-dis">-Rs.0.00</span></div>
@@ -268,7 +277,6 @@ tr:hover td{background:#f8fbff}
         Generate and Save Bill
       </button>
 
-      <!-- ACTION BAR (shown after generate) -->
       <div class="action-bar" id="action-bar">
         <div class="action-title">Export and Share &mdash; <span id="action-bill-no" style="color:var(--blue)"></span></div>
         <div class="action-grid">
@@ -293,9 +301,7 @@ tr:hover td{background:#f8fbff}
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:12px">
         <div class="sec" style="margin:0;border:none;padding:0">Bill History</div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap">
-          <button class="sm-btn xl" onclick="exportAllExcel()">All Bills Excel</button>
-        </div>
+        <button class="sm-btn xl" onclick="exportAllExcel()">All Bills Excel</button>
       </div>
       <div id="bill-table-wrap"><div class="empty">No bills yet - create your first bill</div></div>
     </div>
@@ -308,17 +314,54 @@ tr:hover td{background:#f8fbff}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 
 <script>
+// ── Business Data ─────────────────────────────────────────────────────────────
+var BUSINESSES = {
+  sei: {
+    name:    'Sankalp Electronics & Infosys',
+    email:   'sankalpei@gmail.com',
+    address: 'G-11 Shri Vallabh Complex, Behind SBI, Char Rasta, Modasa'
+  },
+  ci: {
+    name:    'Chopra Infosys',
+    email:   'sankalpei@gmail.com',
+    address: 'G-11 Shri Vallabh Complex, Behind SBI, Char Rasta, Modasa'
+  },
+  dt: {
+    name:    'Dax Technologies',
+    email:   'sankalpei@gmail.com',
+    address: 'G-11 Shri Vallabh Complex, Behind SBI, Char Rasta, Modasa'
+  }
+};
+
+function fillBusiness(){
+  var key   = document.getElementById('bizSelect').value;
+  var badge = document.getElementById('autofill-badge');
+  if(!key){
+    document.getElementById('fromName').value    = '';
+    document.getElementById('fromEmail').value   = '';
+    document.getElementById('fromAddress').value = '';
+    badge.style.display = 'none';
+    return;
+  }
+  var biz = BUSINESSES[key];
+  document.getElementById('fromName').value    = biz.name;
+  document.getElementById('fromEmail').value   = biz.email;
+  document.getElementById('fromAddress').value = biz.address;
+  badge.style.display = 'inline-flex';
+}
+
+// ── State ─────────────────────────────────────────────────────────────────────
 var bills = JSON.parse(localStorage.getItem('sankalpei_bills') || '[]');
 var lastBill = null;
 
 function $(id){ return document.getElementById(id); }
 function fmt(n){ return 'Rs.' + Number(n).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2}); }
 
-function showToast(msg, bg, fg){
+function showToast(msg, bg){
   var t = $('toast');
   t.textContent = msg;
   t.style.background = bg || '#3b82f6';
-  t.style.color = fg || '#fff';
+  t.style.color = '#fff';
   t.classList.add('show');
   setTimeout(function(){ t.classList.remove('show'); }, 3000);
 }
@@ -442,7 +485,7 @@ function sendWhatsApp(bill){
   window.open('https://wa.me/' + num + '?text=' + encodeURIComponent(buildWAMessage(b)), '_blank');
 }
 
-/* ── PDF ─────────────────────────────────────────────────────────── */
+/* ── PDF ──────────────────────────────────────────────────────────────────── */
 function generatePDF(b){
   var jsPDF = window.jspdf.jsPDF;
   var doc = new jsPDF({ unit:'mm', format:'a4' });
@@ -455,34 +498,25 @@ function generatePDF(b){
     doc.text(String(t), x, yy, {align: align||'left'});
   }
 
-  // Header band — white with blue accent line
   rct(0, 0, W, 48, '#ffffff');
-  rct(0, 0, W, 3, '#3b82f6');    // top blue stripe
-  rct(M-2, 10, 5, 30, '#3b82f6'); // left accent block
-
+  rct(0, 0, W, 3, '#3b82f6');
+  rct(M-2, 10, 5, 30, '#3b82f6');
   txt('sankalp', M+7, 24, 20, '#1a2a4a', 'left', 'bold');
-  // manually position "ei" — approximate offset
+  var sw = doc.getTextWidth('sankalp');
   doc.setFontSize(20); doc.setTextColor('#3b82f6'); doc.setFont('helvetica','bold');
-  var sankalpWidth = doc.getTextWidth('sankalp');
-  doc.text('ei', M+7+sankalpWidth, 24);
-
+  doc.text('ei', M+7+sw, 24);
   txt('PERSONAL INVOICE', M+7, 31, 7, '#64748b');
-
   txt('INVOICE', W-M, 14, 8, '#3b82f6', 'right', 'bold');
   txt(b.billNo, W-M, 21, 11, '#1a2a4a', 'right', 'bold');
   txt('Date: ' + b.date, W-M, 28, 8, '#64748b', 'right');
   if(b.dueDate) txt('Due: ' + b.dueDate, W-M, 35, 8, '#64748b', 'right');
 
-  // Light blue divider
   rct(0, 48, W, 2, '#eff6ff');
   y = 58;
 
-  // From / To boxes
   var bw = (W - M*2)/2 - 4;
   rct(M, y, bw, 38, '#f0f6ff');
-  rct(M + bw + 8, y, bw, 38, '#f0f6ff');
-
-  // subtle blue left border on boxes
+  rct(M+bw+8, y, bw, 38, '#f0f6ff');
   rct(M, y, 2, 38, '#3b82f6');
   rct(M+bw+8, y, 2, 38, '#3b82f6');
 
@@ -491,7 +525,7 @@ function generatePDF(b){
   if(b.fromEmail) txt(b.fromEmail, M+6, y+21, 8, '#64748b');
   if(b.fromAddress) txt(b.fromAddress.substring(0,34), M+6, y+27, 8, '#64748b');
 
-  var cx = M + bw + 12;
+  var cx = M+bw+12;
   txt('TO', cx, y+8, 7, '#3b82f6', 'left', 'bold');
   txt(b.clientName, cx, y+15, 10, '#1a2a4a', 'left', 'bold');
   if(b.clientEmail) txt(b.clientEmail, cx, y+21, 8, '#64748b');
@@ -499,7 +533,6 @@ function generatePDF(b){
 
   y += 46;
 
-  // Items table header
   rct(M, y, W-M*2, 9, '#3b82f6');
   doc.setFontSize(8); doc.setFont('helvetica','bold'); doc.setTextColor('#ffffff');
   doc.text('DESCRIPTION', M+4, y+6);
@@ -508,7 +541,6 @@ function generatePDF(b){
   doc.text('AMOUNT', W-M, y+6, {align:'right'});
   y += 9;
 
-  // Item rows
   b.items.forEach(function(it, i){
     var amt = it.qty * it.rate;
     rct(M, y, W-M*2, 9, i%2===0 ? '#f8fbff' : '#ffffff');
@@ -520,12 +552,10 @@ function generatePDF(b){
   });
 
   y += 5;
-  doc.setDrawColor('#bfdbfe');
-  doc.line(M, y, W-M, y);
+  doc.setDrawColor('#bfdbfe'); doc.line(M, y, W-M, y);
   y += 7;
 
-  // Totals
-  var tx = W - M - 72;
+  var tx = W-M-72;
   function trow(label, val, bold, vc){
     doc.setFontSize(bold ? 12 : 9);
     doc.setFont('helvetica', bold ? 'bold' : 'normal');
@@ -539,12 +569,10 @@ function generatePDF(b){
   if(b.disc > 0) trow('Discount (' + b.disc + '%)', '-' + fmt(b.da), false, '#ef4444');
   if(b.tax  > 0) trow('Tax (' + b.tax + '%)', '+' + fmt(b.ta));
   y += 2;
-  doc.setDrawColor('#3b82f6');
-  doc.line(tx, y, W-M, y);
+  doc.setDrawColor('#3b82f6'); doc.line(tx, y, W-M, y);
   y += 6;
   trow('TOTAL DUE', fmt(b.tot), true);
 
-  // Notes
   if(b.notes){
     y += 6;
     rct(M, y, W-M*2, 6, '#eff6ff');
@@ -553,10 +581,8 @@ function generatePDF(b){
     var nl = doc.splitTextToSize(b.notes, W-M*2-6);
     doc.setFontSize(8); doc.setFont('helvetica','normal'); doc.setTextColor('#64748b');
     doc.text(nl, M+4, y);
-    y += nl.length * 5;
   }
 
-  // Footer
   rct(0, 284, W, 13, '#f0f6ff');
   rct(0, 284, W, 2, '#bfdbfe');
   doc.setFontSize(7); doc.setFont('helvetica','normal'); doc.setTextColor('#94a3b8');
@@ -588,12 +614,8 @@ function downloadExcelSingle(bill){
              'Qty': i.qty, 'Rate': i.rate, 'Amount': (i.qty*i.rate).toFixed(2) };
   });
   var wb = XLSX.utils.book_new();
-  var ws1 = XLSX.utils.json_to_sheet(summary);
-  var ws2 = XLSX.utils.json_to_sheet(items);
-  ws1['!cols'] = Object.keys(summary[0]).map(function(k){ return {wch: Math.max(k.length,14)}; });
-  ws2['!cols'] = Object.keys(items[0]).map(function(k){ return {wch: Math.max(k.length,14)}; });
-  XLSX.utils.book_append_sheet(wb, ws1, 'Bill');
-  XLSX.utils.book_append_sheet(wb, ws2, 'Line Items');
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(summary), 'Bill');
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(items), 'Line Items');
   XLSX.writeFile(wb, b.billNo + '.xlsx');
   showToast('Excel downloaded!', '#1d6f42');
 }
@@ -617,12 +639,8 @@ function exportAllExcel(){
     }));
   }, []);
   var wb = XLSX.utils.book_new();
-  var ws1 = XLSX.utils.json_to_sheet(summary);
-  var ws2 = XLSX.utils.json_to_sheet(items);
-  ws1['!cols'] = Object.keys(summary[0]).map(function(k){ return {wch:Math.max(k.length,14)}; });
-  ws2['!cols'] = Object.keys(items[0]).map(function(k){ return {wch:Math.max(k.length,14)}; });
-  XLSX.utils.book_append_sheet(wb, ws1, 'Bills Summary');
-  XLSX.utils.book_append_sheet(wb, ws2, 'Line Items');
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(summary), 'Bills Summary');
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(items), 'Line Items');
   XLSX.writeFile(wb, 'sankalpei-bills_' + new Date().toISOString().slice(0,10) + '.xlsx');
   showToast('All bills exported!', '#1d6f42');
 }
